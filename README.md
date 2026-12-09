@@ -13,7 +13,7 @@ A responsive, static website for the Burmese Letters educational mobile app. Pla
 
 ## Review locally
 
-Open `index.html` directly in a browser. All navigation and assets use relative paths, including support for a GitHub Pages project subdirectory.
+Open `index.html` directly in a browser. All internal navigation and assets use relative paths, including support for a GitHub Pages project subdirectory.
 
 Alternatively, from this directory run `python3 -m http.server 8000` and open `http://localhost:8000`. Python is only an optional local preview tool, not a website dependency.
 
@@ -23,9 +23,11 @@ Check phone and desktop widths, keyboard navigation and focus, the skip link, FA
 
 1. Replace the two PNG placeholders with the supplied artwork, retaining the filenames. Adjust the image width and height attributes in `index.html` if proportions differ.
 2. Update the placeholder alt text in `index.html`. Remove the “App icon artwork coming soon” note and replace or remove the feature figure's placeholder caption.
-3. Replace every `[SUPPORT EMAIL]` and `[EFFECTIVE DATE]`. The placeholder email is intentionally plain text, not a nonfunctional mail link. Add a `mailto:` link when an actual address is supplied.
+3. Replace every `[EMAIL]`, `[PUBLISHER NAME]`, and `[EFFECTIVE DATE]`. The placeholder email is intentionally plain text, not a nonfunctional mail link. Add a `mailto:` link when an actual address is supplied.
 4. Verify the privacy draft against the actual app and integrations: RevenueCat data fields, identifiers, recipients, retention, transfers, provider policy links, platform store practices, device backups, deletion and request processes, parental gate coverage, and children's privacy requirements. Obtain an appropriate privacy review before treating the policy as final. This draft claims no specific regulatory compliance and does not claim that no personal data is collected.
-5. Verify FAQ instructions against the release: purchase and restore controls, reset availability and behavior, audio settings, parental gate, offline entitlement checks, and cross-platform purchase availability. Remove preview notices only after verification.
+5. Verify FAQ instructions against the release: purchase and restore controls, reset control labels, audio settings, parental gate, offline entitlement checks, and cross-platform purchase availability. Remove preview notices only after verification.
+Learning progress reset through Settings is confirmed by the publisher. Backup behavior remains unverified. The privacy page links to the official RevenueCat and Google privacy policies; these links do not verify this app’s integration.
+
 6. Do not add store download buttons until the application is published.
 
 ## GitHub Pages
